@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>서비스 페이지</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <header>
+        <h1>내 웹사이트</h1>
+        <nav>
+            {% include 'navbar.html' %}
+        </nav>
+    </header>
+
+    <main>
+        <h2>제공하는 서비스</h2>
+    <ul>
+        <li>웹 개발</li>
+        <li>앱 개발</li>
+        <li>디지털 마케팅</li>
+    </ul>
+    </main>
+
+    <footer>
+        <p>© 2025 내 웹사이트</p>
+    </footer>
+</body>
+</html>

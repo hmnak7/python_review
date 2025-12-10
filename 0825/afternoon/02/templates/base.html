@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}제목{% endblock %}</title>
+	<!-- <link rel="stylesheet" href="static/style.css"> -->
+    <link rel="stylesheet" href="{{url_for('static', filename='style.css')}}">
+</head>
+<body>
+    <header>
+        <h1>{% block subject %} Home {% endblock %}</h1>
+        <nav>
+            {% include 'navbar.html' %}
+        </nav>
+    </header>
+
+    <main>
+        {% block contact %}
+        <h2>환영합니다!</h2>
+    <p>여기는 홈 페이지입니다. 이곳에서 다양한 정보를 찾아보세요.</p>
+     {% endblock %}
+    </main>
+    
+    <footer>
+        {% include 'footer.html' %}
+    </footer>
+</body>
+</html>

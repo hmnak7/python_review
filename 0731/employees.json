@@ -1,0 +1,20 @@
+[
+    {
+        "id": "001",
+        "name": "이현민",
+        "email": "hmnak7@gmail.com",
+        "department": "마케팅팀"
+    },
+    {
+        "id": "002",
+        "name": "권오일",
+        "email": "oil@gmail.com",
+        "department": "IT팀"
+    },
+    {
+        "id": "003",
+        "name": "이세은",
+        "email": "sesilver@gmail.com",
+        "department": "인사팀"
+    }
+]

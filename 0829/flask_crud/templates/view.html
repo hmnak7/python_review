@@ -1,0 +1,17 @@
+{% extends "base.html" %}
+{% block title %}직원 상세{% endblock %}
+{% block content %}
+<div class="card shadow-sm">
+  <div class="card-header bg-info text-white">
+    직원 상세 정보
+  </div>
+  <div class="card-body">
+    <p><strong>이름:</strong> {{ employee.name }}</p>
+    <p><strong>이메일:</strong> {{ employee.email }}</p>
+    <p><strong>부서:</strong> {{ employee.department }}</p>
+    <p><strong>연봉:</strong> {{ "{:,.2f}".format(employee.salary) }}</p>
+    <p><strong>입사일:</strong> {{ employee.hire_date }}</p>
+    <a href="{{ url_for('index') }}" class="btn btn-secondary">목록으로</a>
+  </div>
+</div>
+{% endblock %}
